@@ -1,3 +1,23 @@
+# Event structure; primitive relations (2 Feb)
+
+## Event structure (bibliography)
+
+* the approach we don't share: tense logic, time is parametrized by the real axis
+[A Prioir](https://scholar.google.hu/scholar?q=Arthur+Prior&btnG=&hl=en&as_sdt=0%2C5&as_vis=1), [Tim Fernando](https://scholar.google.hu/scholar?client=ubuntu&hs=vaK&channel=fs&biw=1528&bih=823&bav=on.2,or.r_cp.&bvm=bv.113034660,d.ZWU&um=1&ie=UTF-8&lr&q=related:bwl39txY5-MiRM:scholar.google.com/)
+* Hans Reichenbach philosopher [wikipedia](https://en.wikipedia.org/wiki/Hans_Reichenbach)
+* B Partee: Nominal and temporal anaphora [springer](http://www.springerlink.com/index/G10671VLKW536812.pdf)
+* P Kiparsky (1968) Tense and mood in Indo-European syntax [JSTOR](http://www.jstor.org/stable/25000312)
+* A Timberlake et al  eds (1985) The Scope of Slavic Aspect [JSTOR](www.jstor.org/stable/414794)
+* Vendler Zéno (1957) [Verbs and times](semantics.uchicago.edu/kennedy/classes/s07/events/vendler57.pdf)
+* [aspect vs Aktionsart](http://www.lingforum.com/forum/viewtopic.php?t=5380&sid=67def3c294a3dd29f95afaae183b6356)
+
+## Two types of binary relations in 4lang
+
+| lowercase      | capital                      |
+|----------------|------------------------------|
+| content words  | function words               |
+| to be expanded | primitive of representation  |
+
 # Representation (19 Jan 2016)
 
 In theory, the `4lang` representation system has three interrelated formalisms:
