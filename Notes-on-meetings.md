@@ -1,3 +1,19 @@
+# Roles and cases (9 Feb)
+
+phenomena we want to give more or less account of
+* verb classes (motion, psych; Levin, Dowty, Vendler; unaccusative)
+* arguments and adjuncts
+* selectional restrictions
+* ergative languages
+* quirky case, `lang`uage `spec`ific component
+
+task
+* compute FrameNet frames from dict_to_4lang graphs, for an other language for with there is a relational parser and a FrameNet, e.g. Chinese  
+
+further reading
+* for the next meeting: [Makrai (2014) Deep cases in the 4lang concept lexicon](http://hlt.bme.hu/en/publ/Makrai_2014)
+* Kornai, Nemeskey, Recski (2016) Detecting optional arguments of verbs, paper/LREC16/Optional
+
 # Event structure; primitive relations (2 Feb)
 
 ## Event structure (bibliography)
