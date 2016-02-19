@@ -13,7 +13,7 @@ task
 further reading
 * [Makrai (2014) Deep cases in the 4lang concept lexicon](http://hlt.bme.hu/en/publ/Makrai_2014)
 * Kornai, Nemeskey, Recski (2016) Detecting optional arguments of verbs, paper/LREC16/Optional
-* John Carroll and Ted Briscoe (1997) [Automatic Extraction of Subcategorization from Corpora](arxiv.org/pdf/cmp-lg/9702002)
+* John Carroll and Ted Briscoe (1997) [Automatic Extraction of Subcategorization from Corpora](https://arxiv.org/pdf/cmp-lg/9702002)
 * DAT say-type vs give-type is parallel to Schank's [(1972)?](http://www.sciencedirect.com/science/article/pii/0010028572900229) `NTRANS` AND `PTRANS`
 
 # Event structure; primitive relations (2 Feb)
