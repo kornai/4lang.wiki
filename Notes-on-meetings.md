@@ -29,9 +29,9 @@ further reading
 * Vendler Zéno (1957) [Verbs and times](semantics.uchicago.edu/kennedy/classes/s07/events/vendler57.pdf)
 * [aspect vs Aktionsart](http://www.lingforum.com/forum/viewtopic.php?t=5380&sid=67def3c294a3dd29f95afaae183b6356)
 
-## Two types of binary relations in 4lang _formulae_
+## Two types of binary relations in 4lang _formulas_
 
-This hold only for formulae. In graphs, primitive node labels listed as a separate resource and all labels are lowercase.
+This holds only for formulas. In graphs, primitive node labels listed as a separate resource and all labels are lowercase.
 
 | lowercase      | capital                      |
 |----------------|------------------------------|
