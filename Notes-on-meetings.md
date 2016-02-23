@@ -1,10 +1,13 @@
-# Roles and cases (9 Feb)
+# Notes on meetings
+
+## Roles and cases (9 Feb)
 
 phenomena we want to give more or less account of
+* reducing ditransitives to binary predicates
 * verb classes (motion, psych; Levin, Dowty, Vendler; unaccusative)
 * arguments and adjuncts
 * selectional restrictions
-* ergative languages
+* [unaccusative_verb](https://en.wikipedia.org/wiki/Unaccusative_verb)s, ergative languages
 * quirky case, `lang`uage `spec`ific component
 
 task
@@ -15,8 +18,6 @@ further reading
 * Kornai, Nemeskey, Recski (2016) Detecting optional arguments of verbs, paper/LREC16/Optional
 * John Carroll and Ted Briscoe (1997) [Automatic Extraction of Subcategorization from Corpora](https://arxiv.org/pdf/cmp-lg/9702002)
 * DAT say-type vs give-type is parallel to Schank's [(1972)?](http://www.sciencedirect.com/science/article/pii/0010028572900229) `NTRANS` AND `PTRANS`
-
-# Event structure; primitive relations (2 Feb)
 
 ## Event structure (bibliography)
 
@@ -38,7 +39,7 @@ This holds only for formulas. In graphs, primitive node labels listed as a separ
 | content words  | function words               |
 | to be expanded | primitive of representation  |
 
-# Representation (19 Jan 2016)
+## Representation (19 Jan 2016)
 
 In theory, the `4lang` representation system has three interrelated formalisms:
 
@@ -46,19 +47,24 @@ In theory, the `4lang` representation system has three interrelated formalisms:
 * graph (good for visualizaton)
 * Eilenberg machines with partitions (operators)
 
-In graph terms, 4-lang is a semantic network with labeled nodes and edges. Node labels range over the whole vocabulary, edge labels are 0, 1, or 2. The label of a node that has a 2-labelled out-edge is a _(primitive) binary predicate_. The set of binary predicates is restricted to a few lexical relations (CAUSE, HAS, etc.) and cases (like DAT). 
+In graph terms, 4-lang is a semantic network with labeled nodes and edges. Node labels range over the whole vocabulary, edge labels are 0, 1, or 2. The label of a node that has a 2-labelled out-edge is a _binary predicate_. The set of binary predicates may be restricted to a few lexical relations (CAUSE, HAS, etc.) and cases (like DAT). 
 
-Deep cases...
+### Graph frameworks
 
-* ...serve selectional restrictions
-* ...play an important role in reducing ditransitives to binary predicates
+- Hyperedge Replacement Grammar
+  - "Graph parsing with s-graph grammars" (J. Groschwitz, A. Koller, C. Teichmann), Proc. ACL, 2015.
+  - "A Synchronous Hyperedge Replacement Grammar based approach for AMR parsing" (X. Peng, L. Song, and D. Gildea), Proc. CoNLL, 2015.
+  - "Parsing Graphs with Hyperedge Replacement Grammars," (D. Chiang, J. Andreas, D. Bauer, K. M. Hermann, B. Jones, and K. Knight), Proc. ACL, 2013.
+- unification
+  - HPSG
+  - PATR [SM Shieber (1984)](www.aclweb.org/anthology/J93-3006) The design of a computer language for linguistic information.
+  - in logical formulas: JA Robinson (1965) A Machine-Oriented Logic Based on the Resolution Principle
 
-## Intermediate representations
+### Intermediate representations
 
 * a path of 0-edges means that all the nodes along the path can be unified (substituted in the first one)
 * similarly, as soon as we have `attack <-1- PAT -2-> dragon`, this subgraph can be replaced by `attack -2-> dragon`. Edge labels 1 and 2 correspond to deep cases AGT and PAT resp.)
 
-## Open questions
+## An open questions
 
 * How do Eilenberg machines frame our grasp of semantics?
-* What are the names of the first two deep cases (NOM/AGT, ACC/PAT)? This is formally irrelevant, but has to be decided. How do we represent [unaccusative_verb](https://en.wikipedia.org/wiki/Unaccusative_verb)s?
