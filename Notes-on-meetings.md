@@ -65,6 +65,6 @@ In graph terms, 4-lang is a semantic network with labeled nodes and edges. Node 
 * a path of 0-edges means that all the nodes along the path can be unified (substituted in the first one)
 * similarly, as soon as we have `attack <-1- PAT -2-> dragon`, this subgraph can be replaced by `attack -2-> dragon`. Edge labels 1 and 2 correspond to deep cases AGT and PAT resp.)
 
-## An open questions
+## An open question
 
 * How do Eilenberg machines frame our grasp of semantics?
