@@ -57,7 +57,7 @@ In graph terms, 4-lang is a semantic network with labeled nodes and edges. Node 
   - "Parsing Graphs with Hyperedge Replacement Grammars," (D. Chiang, J. Andreas, D. Bauer, K. M. Hermann, B. Jones, and K. Knight), Proc. ACL, 2013.
 - unification
   - HPSG
-  - PATR [SM Shieber (1984)](http://www.aclweb.org/anthology/P84-1075) The design of a computer language for linguistic information
+  - `PATR` [Pereira, F. and S. Shieber (1984)](http://www.aclweb.org/anthology/P84-1027) The Semantics of Grammar Formalisms Seen as Computer Languages
   - in logical formulas: JA Robinson (1965) A Machine-Oriented Logic Based on the Resolution Principle
 
 ### Intermediate representations
