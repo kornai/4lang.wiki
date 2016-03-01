@@ -30,15 +30,6 @@ further reading
 * Vendler Zéno (1957) [Verbs and times](semantics.uchicago.edu/kennedy/classes/s07/events/vendler57.pdf)
 * [aspect vs Aktionsart](http://www.lingforum.com/forum/viewtopic.php?t=5380&sid=67def3c294a3dd29f95afaae183b6356)
 
-## Two types of binary relations in 4lang _formulas_
-
-This holds only for formulas. In graphs, primitive node labels listed as a separate resource and all labels are lowercase.
-
-| lowercase      | capital                      |
-|----------------|------------------------------|
-| content words  | function words               |
-| to be expanded | primitive of representation  |
-
 ## Representation (19 Jan 2016)
 
 In theory, the `4lang` representation system has three interrelated formalisms:
@@ -47,7 +38,8 @@ In theory, the `4lang` representation system has three interrelated formalisms:
 * graph (good for visualizaton)
 * Eilenberg machines with partitions (operators)
 
-In graph terms, 4-lang is a semantic network with labeled nodes and edges. Node labels range over the whole vocabulary, edge labels are 0, 1, or 2. The label of a node that has a 2-labelled out-edge is a _binary predicate_. The set of binary predicates may be restricted to a few lexical relations (CAUSE, HAS, etc.) and cases (like DAT). 
+In graph terms, 4-lang is a semantic network with labeled nodes and edges. Node labels range over the whole vocabulary, edge labels are 0, 1, or 2. The label of a node that has a 2-labelled out-edge is a _binary predicate_. 
+A set of primitive nodes (nodes that don't have to be expanded with their defining graphs, e.g. cause, has, after, lack) have to be listed in a separate resource.
 
 ### Graph frameworks
 
