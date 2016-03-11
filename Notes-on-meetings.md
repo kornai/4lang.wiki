@@ -36,7 +36,7 @@ In theory, the `4lang` representation system has three (interrelated) formalisms
 
 * logical formulae ((linear) strings)
 * graph (good for visualizaton)
-* Eilenberg machines with partitions (operators)
+* Eilenberg machines with partitions (operators. But it is not clear, how Eilenberg machines frame our grasp of semantics.)
 
 In graph terms, 4-lang is a semantic network with labeled nodes and edges. Node labels range over the whole vocabulary, edge labels are 0, 1, or 2. The label of a node that has a 2-labelled out-edge is a _binary predicate_. 
 A set of primitive nodes (nodes that don't have to be expanded with their defining graphs, e.g. cause, has, after, lack) have to be listed in a separate resource.
@@ -55,8 +55,4 @@ A set of primitive nodes (nodes that don't have to be expanded with their defini
 ### Intermediate representations
 
 * a path of 0-edges means that all the nodes along the path can be unified (substituted in the first one)
-* similarly, as soon as we have `attack <-1- PAT -2-> dragon`, this subgraph can be replaced by `attack -2-> dragon`. Edge labels 1 and 2 correspond to deep cases AGT and PAT resp.)
-
-## An open question
-
-* How do Eilenberg machines frame our grasp of semantics?
+* similarly, as soon as we have `attack <-1- PAT -2-> dragon`, this subgraph can be replaced by `attack -2-> dragon`. Edge labels 1 and 2 correspond to deep cases AGT and PAT resp.
