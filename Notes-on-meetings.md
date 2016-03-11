@@ -32,9 +32,9 @@ further reading
 
 ## Representation (19 Jan 2016)
 
-In theory, the `4lang` representation system has three interrelated formalisms:
+In theory, the `4lang` representation system has three (interrelated) formalisms:
 
-* logical formulae ("linear" strings)
+* logical formulae ((linear) strings)
 * graph (good for visualizaton)
 * Eilenberg machines with partitions (operators)
 
