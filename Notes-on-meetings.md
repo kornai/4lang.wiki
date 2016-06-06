@@ -1,5 +1,36 @@
 # Notes on meetings
 
+## Universal dependencies
+
+### Core dependents of clausal predicates
+* nsubj csubj nsubjpass csubjpass `1, AGT`
+* dobj ccomp xcomp `2, PAT`
+* iobj `DAT`
+
+### Non-core dependents of clausal predicates
+* nmod advcl advmod neg `0`
+
+### Special clausal dependents
+* vocative discourse expl -- baseline `0`
+* aux auxpass cop `0`
+* mark punct -- drop the depentent
+
+### Noun dependents 
+* relational nouns (occasion `=TO`, duty `=POSS`)
+* nummod nmod acl amod det neg `0`
+* appos `<-0->`
+
+### Case-marking, prepositions, possessive
+* case (see section _intermediate representations_)
+
+### Coordination, Compounding and unanalyzed
+* use Enhanced Representation
+* conj cc compound mwe goeswith name foreign -- drop the relation
+* punct -- drop the dependent
+
+### Loose joining relations
+* do not handle
+
 ## Roles and cases (9 Feb)
 
 phenomena we want to give more or less account of
