@@ -5,13 +5,13 @@
 ### Core dependents of clausal predicates
 * nsubj csubj nsubjpass csubjpass `1, AGT`
 * dobj ccomp xcomp `2, PAT`
-* iobj `DAT`
+* iobj `DAT`. If the clausal predicate does not have a `DAT`, insert a (binary) `TO`
 
 ### Non-core dependents of clausal predicates
 * nmod advcl advmod neg `0`
 
 ### Special clausal dependents
-* vocative discourse expl -- baseline `0`
+* vocative discourse expl -- as a baseline, `0`
 * aux auxpass cop `0`
 * mark punct -- drop the depentent
 
