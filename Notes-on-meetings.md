@@ -12,8 +12,10 @@
 
 ### Special clausal dependents
 * vocative discourse expl -- as a baseline, `0`
-* aux auxpass cop `0`
-* mark punct -- drop the depentent
+* aux auxpass cop punct `0`
+* mark 
+  * if the head is contentful, _Forces engaged in fighting after insurgents attacked_ `engage <-1- after -2-> attack`
+  * else _He says that you like to swim_ `say -2-> swim` (`1` comes from the dobj)
 
 ### Noun dependents 
 * relational nouns (occasion `=TO`, duty `=POSS`)
