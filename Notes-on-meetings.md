@@ -20,7 +20,7 @@
 ### Noun dependents 
 * relational nouns (occasion `=TO`, duty `=POSS`)
 * nummod nmod acl amod det neg `0`
-* appos `<-0->`
+* appos _Sam , my brother , arrived_ `sam <-0-> brother`
 
 ### Case-marking, prepositions, possessive
 * case (see section _intermediate representations_)
