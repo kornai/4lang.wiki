@@ -12,3 +12,4 @@
 * nominal and transitive verb, nominal = obj: close, record, track
 * psycho: `love: emotion,...`, `respect: feeling`
 * misc: perform
+* subj would be PAT and obj AGT: belong
