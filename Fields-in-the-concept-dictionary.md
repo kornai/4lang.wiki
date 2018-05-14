@@ -18,4 +18,4 @@
 |150|U|intransitive verb|
 |100|D|determiner
 |157|G|other function word
-|7|#|not pecified|
+|7|#|not specified|
